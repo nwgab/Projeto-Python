@@ -1,0 +1,14 @@
+[
+    {
+        "usuario": "admin",
+        "cpf": "123",
+        "tipo_conta": "administrador"
+    },
+    {
+        "usuario": "teste",
+        "idade": "19",
+        "cpf": "123",
+        "setor": "Gerenciamento",
+        "tipo_conta": "Gerenciamento"
+    }
+]
